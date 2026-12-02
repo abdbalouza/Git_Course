@@ -1,2 +1,4 @@
 # Git_Course
 For Elzero Web school Git Course
+
+## Project Motes
